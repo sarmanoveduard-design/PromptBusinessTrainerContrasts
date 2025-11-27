@@ -25,7 +25,7 @@
 
 ## 📂 Структура проекта
 
-
+```
 PromptBusinessTrainerContrasts/
 │
 ├── app/
@@ -39,7 +39,7 @@ PromptBusinessTrainerContrasts/
 ├── README.md
 ├── .env.example # Шаблон для переменных среды
 └── .env # (НЕ загружается в репозиторий)
-
+```
 ---
 
 ## ⚙️ Установка и запуск

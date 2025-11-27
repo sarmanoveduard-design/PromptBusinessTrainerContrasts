@@ -1,0 +1,17 @@
+# Виртуальное окружение
+.venv/
+
+# Персональные ключи
+.env
+
+# Кэш Python
+__pycache__/
+*.pyc
+
+# VS Code настройки
+.vscode/
+
+# Системные файлы
+.idea/
+.DS_Store
+Thumbs.db

@@ -26,19 +26,23 @@
 ## 📂 Структура проекта
 
 ```
-PromptBusinessTrainerContrasts/
+📁 PromptBusinessTrainerContrasts/
 │
-├── app/
-│ ├── init.py
-│ ├── prompts.py # Базовый промпт + 3 контрастных варианта
-│ └── generate_responses.py # Скрипт генерации ответов модели
+├── 📁 app/
+│ ├── 📄 init.py
+│ ├── 📄 prompts.py
+│ └── 📄 generate_responses.py
 │
-├── outputs/ # Здесь появляются результаты
+├── 📁 outputs/
+│ ├── 📄 base_prompt_response.txt
+│ ├── 📄 style_contrast_response.txt
+│ ├── 📄 format_contrast_response.txt
+│ └── 📄 role_contrast_response.txt
 │
-├── requirements.txt
-├── README.md
-├── .env.example # Шаблон для переменных среды
-└── .env # (НЕ загружается в репозиторий)
+├── 📄 .env.example
+├── 📄 .gitignore
+├── 📄 README.md
+└── 📄 requirements.txt
 ```
 ---
 
